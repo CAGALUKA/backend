@@ -1,0 +1,7 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+backend/uploads/
+backend/outputs/
+.idea/
